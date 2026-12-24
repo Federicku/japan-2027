@@ -150,8 +150,8 @@ section{margin-top:34px}
 <div class="card pass"><div class="band"><span>Arrive · Sun Feb 21</span><span>PR 428</span></div>
 <div class="rt"><div><b>MNL</b><small>Manila 7:40 AM</small></div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/></svg><div><b>NRT</b><small>Narita T2 12:50 PM</small></div></div>
 <div class="ft">Then Narita Express to Shinjuku, about 1.5 hours.</div></div>
-<div class="card stay" style="border-left-color:#7C9BD1"><h3>Tokyo · 5 nights</h3><p><b>Feb 21–26 · Happystay201 (booked).</b> Near Shin-Okubo Station on the Yamanote Line: 1 stop to Shinjuku, about 20 min to Busta Shinjuku, and a walk to Kabukicho and Godzilla. 2 bedrooms, 4 beds.</p></div>
-<div class="card stay" style="border-left-color:var(--shu)"><h3>Kyoto · 2 nights</h3><p><b>Feb 26–28 · Kyoto Station Guesthouse Michi (booked).</b> South side of Kyoto Station, about 10 min walk to the Hachijo East exit. Check-in listed 3–6 PM, checkout 10 AM.</p></div>
+<div class="card stay" style="border-left-color:#7C9BD1"><h3>Tokyo · 5 nights</h3><p><b>Feb 21–26 · Tokyo Airbnb (booked).</b> Near Shin-Okubo Station on the Yamanote Line: 1 stop to Shinjuku, about 20 min to Busta Shinjuku, and a walk to Kabukicho and Godzilla. 2 bedrooms, 4 beds.</p></div>
+<div class="card stay" style="border-left-color:var(--shu)"><h3>Kyoto · 2 nights</h3><p><b>Feb 26–28 · Kyoto Airbnb (booked).</b> South side of Kyoto Station, about 10 min walk to the Hachijo East exit. Check-in listed 3–6 PM, checkout 10 AM.</p></div>
 </div>
 </section>
 
@@ -282,7 +282,7 @@ w:[['Takebashi Station → MOMAT → East Gardens',['Takebashi Station','Nationa
 m:[['pay','MOMAT about ¥500'],['pay','Mori from about ¥2,600']],tip:'MOMAT sometimes closes between exhibitions (last year Feb 9 to Mar 2), so check its calendar before the trip.'},
 {id:'d6',k:'金',d:'Fri Feb 26',t:'Fushimi Inari and Ninenzaka',h:'稲荷',c:K,s:[
 ['9:45','Nozomi to Kyoto','From Tokyo or Shinagawa, about 2 hr 15 min; arrive about noon','Kyoto Station'],
-['12:30','Drop bags at Guesthouse Michi','About 10 min walk from the Hachijo East exit; ask the host about early bag drop',''],
+['12:30','Drop bags at the Kyoto Airbnb','About 10 min walk from the Hachijo East exit; ask the host about early bag drop',''],
 ['1:30','Fushimi Inari Taisha','JR Nara Line, 5 min to Inari Station. Walk the first gates only, about 45–60 min','Fushimi Inari Taisha'],
 ['4:00','Taxi to Ninenzaka','About 15 min; two taxis or one large taxi for five','Ninenzaka'],
 ['','Hokan-ji (Yasaka Pagoda) at sunset','Free to see from the street, at the top of the slope','Hokan-ji Yasaka Pagoda'],
@@ -290,7 +290,7 @@ m:[['pay','MOMAT about ¥500'],['pay','Mori from about ¥2,600']],tip:'MOMAT som
 w:[['Inari Station → Senbon Torii',['Inari Station Kyoto','Senbon Torii Fushimi Inari']],['Ninenzaka → Yasaka Pagoda → Gion',['Ninenzaka','Hokan-ji Yasaka Pagoda','Gion Hanamikoji Street']]],
 m:[['pay','Train ¥14,170'],['free','Fushimi Inari and Ninenzaka free']],tip:'Short on energy? Check in first at 3 PM, then do Ninenzaka and Gion in the evening.'},
 {id:'d7',k:'土',d:'Sat Feb 27',t:'Hakodateyama snow day',h:'雪',c:B,s:[
-['7:15','Walk to Kyoto Station','About 10 min from the guesthouse','Kyoto Station'],
+['7:15','Walk to Kyoto Station','About 10 min from the Kyoto Airbnb','Kyoto Station'],
 ['7:30','JR Kosei Line to Omi-Imazu','About 50 min on a Special Rapid; local trains take longer','Omi-Imazu Station'],
 ['','Bus to Hakodateyama','About 20 min. Buses are not frequent; two taxis take about 10 min (6 km)','Hakodateyama Gondola'],
 ['Morning','Gondola up, about 8 min','Free fenced snow play area with a moving walkway; sledding and Lake Biwa views','Biwako Hakodateyama Ski Resort'],
@@ -319,7 +319,7 @@ ${x.tip?`<div class="tip"><b>Tip:</b> ${x.tip}</div>`:''}</div></article>`).join
 const cost=[['Bullet train, Tokyo to Kyoto',14170],['Mt. Fuji day',6500],['Hakodateyama train and bus',2800],['Shibuya Sky (before 3 PM)',2700],['Mori Art Museum',2600],['Hakodateyama gondola',2600],['MOMAT',500]];
 const mx=cost[0][1];
 document.getElementById('bars').innerHTML=cost.map((c,i)=>`<div class="bar${i==0?' big':''}"><div class="lb"><span>${c[0]}</span><span>¥${c[1].toLocaleString('en-US')}</span></div><div class="tr"><div class="fl" style="width:${(c[1]/mx*100).toFixed(1)}%"></div></div></div>`).join('');
-const todo=['Tokyo stay booked: Happystay201, Feb 21–26','Kyoto stay booked: Guesthouse Michi, Feb 26–28','Fuji bus seats both ways for Feb 22','Shibuya Sky tickets for Feb 24, last slot before 3 PM','Bullet train seats to Kyoto for Feb 26','Hakodateyama gondola tickets for Feb 27 and the Omi-Imazu bus timetable','Suica or ICOCA cards for everyone'];
+const todo=['Tokyo Airbnb booked: Feb 21–26','Kyoto Airbnb booked: Feb 26–28','Fuji bus seats both ways for Feb 22','Shibuya Sky tickets for Feb 24, last slot before 3 PM','Bullet train seats to Kyoto for Feb 26','Hakodateyama gondola tickets for Feb 27 and the Omi-Imazu bus timetable','Suica or ICOCA cards for everyone'];
 let saved={};try{saved=JSON.parse(localStorage.getItem('jp27-chk')||'{}')}catch(e){}
 const chk=document.getElementById('chk'),prog=document.getElementById('prog');
 chk.innerHTML=todo.map((t,i)=>`<label><input type="checkbox" id="c${i}" ${saved['c'+i]?'checked':''}><span>${t}</span></label>`).join('');
