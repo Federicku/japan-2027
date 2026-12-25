@@ -174,7 +174,7 @@ section{margin-top:34px}
 <p class="lead">Tickets and transport between places, per person. Lodging, food, airport trains and city trains are extra.</p>
 <div class="card"><div class="bars" id="bars"></div>
 <div class="tot"><div><b>¥40,770</b><span>per person</span></div></div></div>
-<p class="note">Free on this trip: Shinjuku's 3D cat and Godzilla, Omoide Yokocho, Senso-ji, Nakamise Street, the Asakusa viewing deck, Ameyoko, Ueno Park, Akihabara, Meiji Jingu, Harajuku, Shibuya Crossing, Fushimi Inari, Ninenzaka, Yasaka Pagoda, Gion and Arashiyama.</p>
+<p class="note">Free on this trip: Shinjuku's 3D cat and Godzilla, Omoide Yokocho, Senso-ji, Nakamise Street, Tsukiji Outer Market browsing, Ginza, the Asakusa viewing deck, Ameyoko, Ueno Park, Akihabara, Meiji Jingu, Harajuku, Shibuya Crossing, Fushimi Inari, Ninenzaka, Yasaka Pagoda, Gion and Arashiyama.</p>
 </section>
 
 <style>
@@ -265,13 +265,15 @@ tip:'Book both bus seats online two to three weeks ahead so all five sit togethe
 ['Evening','Akihabara','Electric town lights, anime and game shops; JR, 2 stops from Ueno','Akihabara Electric Town']],
 w:[['Asakusa Station → Kaminarimon → Senso-ji → viewing deck',['Asakusa Station','Kaminarimon','Senso-ji','Asakusa Culture Tourist Information Center']],['Ueno Station → Ameyoko → Ueno Park',['Ueno Station','Ameyoko Shopping Street','Ueno Park']]],
 m:[['free','All free']],tip:'It is the Emperor\u2019s Birthday, a public holiday, so start early at Asakusa and keep the afternoon slow.'},
-{id:'d4',k:'水',d:'Wed Feb 24',t:'Tokyo Disneyland',h:'舞浜',c:T,s:[
-['7:45','Train to Maihama','Yamanote Line to Tokyo Station, then the JR Keiyo Line; about 1 hour','Maihama Station'],
-['9:00','Tokyo Disneyland opens','Open 9 AM to 9 PM','Tokyo Disneyland'],
-['','Use the Tokyo Disney Resort app','Wait times, show times, mobile food orders and paid ride passes',''],
-['Lunch','Sit-down lunch break','Rest your legs before the afternoon',''],
-['Evening','Night parade, then head back','Leave after the parade instead of staying until closing','Tokyo Disneyland']],
-m:[['pay','Ticket about ¥9,400 (Klook about ₱3,700)']],tip:'At Tokyo Station the Keiyo Line platform is a long walk, about 15 minutes; follow the red signs and use the moving walkways.'},
+{id:'d4',k:'水',d:'Wed Feb 24',t:'Tsukiji, Ginza, then Disney',h:'舞浜',c:T,s:[
+['9:30','Tsukiji Outer Market','Seafood breakfast and street snacks; Hibiya Line to Tsukiji','Tsukiji Outer Market'],
+['11:00','Ginza','Walk the main street; Ginza Six rooftop garden is free','Ginza Six'],
+['Lunch','Sit-down lunch, then rest','Keep energy for the evening',''],
+['2:15','Train to Maihama','JR Keiyo Line from Tokyo Station, about 15 min after the long platform walk','Maihama Station'],
+['3:00','Tokyo Disneyland','Use the Tokyo Disney Resort app for wait times and show times','Tokyo Disneyland'],
+['Evening','Night parade and the castle lights','Leave after the parade instead of staying until closing','Tokyo Disneyland']],
+w:[['Tsukiji Station → Outer Market → Ginza',['Tsukiji Station','Tsukiji Outer Market','Ginza Six']]],
+m:[['pay','1-Day Passport about ¥9,400 (Klook about ₱3,700)']],tip:'Buy a regular 1-Day Passport: the cheaper After 3 ticket is for weekends and holidays only, and the After 5 ticket starts at 5 PM. At Tokyo Station, the Keiyo Line platform is about a 15-minute walk; use the moving walkways.'},
 {id:'d5',k:'木',d:'Thu Feb 25',t:'Meiji Jingu to Shibuya',h:'渋谷',c:T,s:[
 ['9:00','Meiji Jingu','Forest walk to the shrine while it is quiet','Meiji Jingu'],
 ['10:30','Takeshita Street and Omotesando','Harajuku shopping streets','Takeshita Street'],
@@ -321,7 +323,7 @@ ${x.tip?`<div class="tip"><b>Tip:</b> ${x.tip}</div>`:''}</div></article>`).join
 const cost=[['Bullet train, Tokyo to Kyoto',14170],['Tokyo Disneyland ticket',9400],['Mt. Fuji day',6500],['Hakodateyama train and bus',2800],['Shibuya Sky (before 3 PM)',2700],['Mori Art Museum',2600],['Hakodateyama gondola',2600]];
 const mx=cost[0][1];
 document.getElementById('bars').innerHTML=cost.map((c,i)=>`<div class="bar${i==0?' big':''}"><div class="lb"><span>${c[0]}</span><span>¥${c[1].toLocaleString('en-US')}</span></div><div class="tr"><div class="fl" style="width:${(c[1]/mx*100).toFixed(1)}%"></div></div></div>`).join('');
-const todo=['Tokyo Airbnb booked, Feb 21–26','Kyoto Airbnb booked, Feb 26–28','Fuji bus seats both ways for Feb 22','Tokyo Disneyland tickets for Feb 24 (Klook)','Shibuya Sky tickets for Feb 25, last slot before 3 PM','Bullet train seats to Kyoto for Feb 26','Hakodateyama gondola tickets for Feb 27 and the Omi-Imazu bus timetable','Suica or ICOCA cards for everyone'];
+const todo=['Tokyo Airbnb booked, Feb 21–26','Kyoto Airbnb booked, Feb 26–28','Fuji bus seats both ways for Feb 22','Tokyo Disneyland 1-Day Passports for Feb 24 (Klook), arriving 3 PM','Shibuya Sky tickets for Feb 25, last slot before 3 PM','Bullet train seats to Kyoto for Feb 26','Hakodateyama gondola tickets for Feb 27 and the Omi-Imazu bus timetable','Suica or ICOCA cards for everyone'];
 let saved={};try{saved=JSON.parse(localStorage.getItem('jp27-chk')||'{}')}catch(e){}
 const chk=document.getElementById('chk'),prog=document.getElementById('prog');
 chk.innerHTML=todo.map((t,i)=>`<label><input type="checkbox" id="c${i}" ${saved['c'+i]?'checked':''}><span>${t}</span></label>`).join('');
